@@ -1,4 +1,4 @@
-# 📚 Book Request Management System
+# Book Request Management System
 ### PHP & MySQL Assignment — Multi-Role Web Application
 
 ---
@@ -39,7 +39,7 @@ Visit: `http://localhost/book-request-system/`
 | Admin       | `admin`      | `admin123`      | `/admin/login.php`                     |
 | Super Admin | `superadmin` | `superadmin123` | `/superadmin/login.php`                |
 
-> ⚠️ **Change default passwords immediately after setup!**
+>  **Change default passwords immediately after setup!**
 
 ---
 
@@ -111,5 +111,3 @@ book-request-system/
 
 ---
 
-## Submission Format
-Zip the project folder as: `ashar_naveed_22P9346.zip`
